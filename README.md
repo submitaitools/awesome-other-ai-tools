@@ -47,6 +47,7 @@ This list was curated by [SubmitAITools.org](https://submitaitools.org/) – you
 
 **Top Tools:**
 - [SubmitAITools.org](https://submitaitools.org/)
+- [Botstest](https://botstest.com/)
 - [AI Tools Directory](https://aitools.directory/)
 - [ToolBox AI](https://www.toolbox.ai/)
 - [AI Startup Finder](https://aistartupfinder.com/)
