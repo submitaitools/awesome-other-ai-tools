@@ -78,3 +78,5 @@ This list was curated by [SubmitAITools.org](https://submitaitools.org/) – you
 
 ---
 
+
+- [Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor) - Structured whiteboard drawing instructions, recorded lesson playback, and model-comparison benchmarks; new lessons require API keys.
