@@ -78,3 +78,5 @@ This list was curated by [SubmitAITools.org](https://submitaitools.org/) – you
 
 ---
 
+
+- [ViralForge](https://github.com/fendouai/ViralForge) - Local short-video structure analysis and editable VFML project exports through CLI and MCP.
