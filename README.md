@@ -27,6 +27,7 @@ This list was curated by [SubmitAITools.org](https://submitaitools.org/) – you
 - [Cohere](https://cohere.ai/)
 - [Mistral](https://mistral.ai/)
 - [Meta LLaMA](https://ai.facebook.com/blog/introducing-llama-the-open-weight-large-language-model/)
+- [SealedIn](https://sealedin.ai) - Privacy-focused AI router with no account or registration, uncensored models and abliterated routes; free MCP discovery and prepaid inference.
 
 ---
 
