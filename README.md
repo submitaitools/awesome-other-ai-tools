@@ -15,6 +15,7 @@ This list was curated by [SubmitAITools.org](https://submitaitools.org/) – you
 - [Microsoft Content Moderator](https://azure.microsoft.com/en-us/services/cognitive-services/content-moderator/)
 - [Nanonets](https://www.nanonets.com/)
 - [DeepAI NSFW API](https://deepai.org/machine-learning-model/nsfw-detector)
+- [ReMynd](https://remyndai.com) - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
 
 ---
 
