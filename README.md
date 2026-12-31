@@ -27,6 +27,7 @@ This list was curated by [SubmitAITools.org](https://submitaitools.org/) – you
 - [Cohere](https://cohere.ai/)
 - [Mistral](https://mistral.ai/)
 - [Meta LLaMA](https://ai.facebook.com/blog/introducing-llama-the-open-weight-large-language-model/)
+- [Seb AI](https://sebaioffical.lovable.app) - Free AI chat assistant by Seb AI Inc with free S1/S2/S3 models, premium S4/S4.1, SebImage, API and Seb AI Studio; no sign-up needed.
 
 ---
 
